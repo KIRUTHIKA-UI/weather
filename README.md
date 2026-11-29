@@ -1,11 +1,15 @@
 # WeatherNow
 
-A city weather dashboard built in 4 weeks for the SkillMe internship.
+My first web project. It shows the weather for a city.
 
-**Week 1:** static layout with HTML and CSS (search form, current-weather card, 7 forecast cards using sample data).
+## What I built this week
+- A search box
+- A big card for today's weather
+- 7 small cards for the week
 
-## Run it
-Open `index.html` in your browser.
+## What I learned
+- How flexbox puts cards in a row
+- How CSS variables keep colours the same everywhere
 
 ## Screenshot
-_Add a screenshot here._
+(add your screenshot here)
