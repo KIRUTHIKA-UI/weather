@@ -1,1 +1,1 @@
-// Week 1: layout only. JavaScript comes in Week 2.
+// JavaScript will be added next week
