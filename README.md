@@ -12,4 +12,4 @@ My first web project. It shows the weather for a city.
 - How CSS variables keep colours the same everywhere
 
 ## Screenshot
-![Weather layout](screenshot.png)
+![Weather layout](weather.png)
