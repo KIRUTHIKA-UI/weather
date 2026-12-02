@@ -29,3 +29,4 @@ My first web project. It shows the weather for a city.
 
 ## Screenshot
 ![Week 2 with °F toggle](week2.png)
+![Fahrenheit view](fahrenheit.png)
