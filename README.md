@@ -28,5 +28,4 @@ My first web project. It shows the weather for a city.
 - Why temperatures are stored in Celsius and converted only when showing them
 
 ## Screenshot
-
-![WeatherNow
+![Week 2 with °F toggle](week2.png)
